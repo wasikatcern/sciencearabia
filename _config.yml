@@ -1,0 +1,6 @@
+title: Science Arabia
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  entity_output: as_char
