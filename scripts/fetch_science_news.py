@@ -1,17 +1,29 @@
 #!/usr/bin/env python3
 """Fetch Arab-region science news for the Science Arabia Newsroom section.
 
-No paid services, no API keys: pulls public RSS feeds with the Python
-standard library only, so it can run for free on a GitHub Actions schedule
-with zero setup. Writes _data/science_news.json, which _pages/science-magazine.md
-renders via Liquid (site.data.science_news).
+No paid services, no API keys: pulls public RSS feeds and scrapes a few
+university news pages with the Python standard library only, so it can run
+for free on a GitHub Actions schedule with zero setup. Writes
+_data/science_news.json, which index.md renders via Liquid
+(site.data.science_news).
 
-Sources (both general, both keyword-filtered -- see Design notes on why a
-dedicated Arab News Science & Technology feed was tried and dropped):
-  - Arab News, main feed
-  - Al Jazeera, main feed
-Items are kept only if the title/description/category matches a
-science/technology keyword list.
+Two groups of sources, kept separate in the output:
+
+1. Saudi university research news (the primary feed for this site).
+   Scraped straight from each university's own news pages, using each
+   site's *Research* category filter -- so "is this actually research
+   news?" is answered by the university's own editorial categorisation,
+   not by keyword guessing or an LLM. Only items published within
+   UNIVERSITY_WINDOW_DAYS are kept.
+     - KAUST   (research category)
+     - KFUPM   (research category)
+   Each university needs its own small parser, because none of them
+   publish RSS and no two use the same markup. Adding a university means
+   adding one entry to UNIVERSITY_SOURCES with a parser function.
+
+2. Regional media, general feeds filtered by science/technology keywords:
+     - Arab News, main feed
+     - Al Jazeera, main feed
 
 Design notes:
   - Each source is fetched independently and failures are caught per-source,
@@ -28,6 +40,11 @@ Design notes:
     Arabic-language sources, or write tighter one-line summaries) is a
     reasonable next step, but needs a provider decision and an API key
     stored as a repo secret -- deliberately left out of this first version.
+  - University scraping depends on each site's current HTML, so a redesign
+    on their end breaks that one parser. Failures are per-source and the
+    run continues, so a broken parser means that university silently drops
+    out rather than the whole Newsroom going empty. Check the run log if a
+    university stops appearing.
 """
 
 import json
@@ -36,7 +53,7 @@ import re
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 
@@ -52,6 +69,13 @@ TIMEOUT = 20
 MAX_ITEMS_TOTAL = 12
 MAX_ITEMS_PER_SOURCE = 8
 SUMMARY_MAX_CHARS = 220
+
+# How far back university research news stays on the page. The run happens
+# several times a day, so this is the display window, not a polling gap:
+# an item published today keeps showing for a week, then drops off.
+UNIVERSITY_WINDOW_DAYS = 7
+MAX_UNIVERSITY_ITEMS_PER_SOURCE = 6
+MAX_UNIVERSITY_ITEMS_TOTAL = 12
 
 SCIENCE_KEYWORDS = [
     "scien", "research", "researcher", "university", "universit", "study finds",
@@ -77,6 +101,22 @@ SOURCES = [
         "name": "Al Jazeera",
         "feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
         "mode": "keyword",
+    },
+]
+
+# Saudi university research news. Each entry points at that university's own
+# *Research*-category news listing, so the filtering is theirs, not ours.
+# `parser` is filled in below, once the parser functions are defined.
+UNIVERSITY_SOURCES = [
+    {
+        "name": "KAUST",
+        "url": "https://www.kaust.edu.sa/en/news?categories=research",
+        "parser": "parse_kaust",
+    },
+    {
+        "name": "KFUPM",
+        "url": "https://news.kfupm.edu.sa/news?category=Research",
+        "parser": "parse_kfupm",
     },
 ]
 
@@ -168,6 +208,112 @@ def is_science_relevant(item):
     return any(kw in hay for kw in SCIENCE_KEYWORDS)
 
 
+# ---------------------------------------------------------------------------
+# University news parsers
+#
+# One per university, because none of them offer RSS and no two share markup.
+# Each takes the page HTML and returns a list of
+# {title, link, summary, pub_dt} dicts; date parsing failures yield pub_dt
+# None, and those items get dropped by the freshness filter rather than
+# silently shown with no date.
+# ---------------------------------------------------------------------------
+
+def _absolute(base, href):
+    if href.startswith("http://") or href.startswith("https://"):
+        return href
+    return base.rstrip("/") + "/" + href.lstrip("/")
+
+
+def parse_kaust(html):
+    """KAUST: <article class="pp-search__item"> blocks, date like '10 December, 2026'."""
+    items = []
+    for block in re.findall(r'<article class="pp-search__item".*?</article>', html, re.S):
+        link_m = re.search(r'<a[^>]+href="([^"]+)"', block)
+        title_m = re.search(r'<h3 class="pp-search__item_title">(.*?)</h3>', block, re.S)
+        date_m = re.search(r'<time class="pp-search__item_date">([^<]+)</time>', block)
+        summary_m = re.search(r'<div class="pp-search__item_copy">(.*?)</div>', block, re.S)
+        if not (link_m and title_m):
+            continue
+        pub_dt = None
+        if date_m:
+            try:
+                pub_dt = datetime.strptime(date_m.group(1).strip(), "%d %B, %Y").replace(tzinfo=timezone.utc)
+            except ValueError:
+                pub_dt = None
+        items.append({
+            "title": strip_html(title_m.group(1)),
+            "link": _absolute("https://www.kaust.edu.sa", link_m.group(1)),
+            "summary": strip_html(summary_m.group(1)) if summary_m else "",
+            "pub_dt": pub_dt,
+        })
+    return items
+
+
+def parse_kfupm(html):
+    """KFUPM: <div class="card news-card"> blocks, date like 'Dec 06, 2026'."""
+    items = []
+    for block in re.findall(r'<div class="card news-card.*?(?=<div class="card news-card|<footer|\Z)', html, re.S):
+        title_m = re.search(r'<h3 class="card-title"><a href="([^"]+)"[^>]*>(.*?)</a>', block, re.S)
+        date_m = re.search(r'<small class="text-muted">([^<]+)</small>', block)
+        summary_m = re.search(r'<p class="card-text">(.*?)</p>', block, re.S)
+        if not title_m:
+            continue
+        pub_dt = None
+        if date_m:
+            try:
+                pub_dt = datetime.strptime(date_m.group(1).strip(), "%b %d, %Y").replace(tzinfo=timezone.utc)
+            except ValueError:
+                pub_dt = None
+        items.append({
+            "title": strip_html(title_m.group(2)),
+            "link": _absolute("https://news.kfupm.edu.sa", title_m.group(1)),
+            "summary": strip_html(summary_m.group(1)) if summary_m else "",
+            "pub_dt": pub_dt,
+        })
+    return items
+
+
+PARSERS = {"parse_kaust": parse_kaust, "parse_kfupm": parse_kfupm}
+
+
+def collect_universities():
+    """Research news from Saudi university sites, published within the window.
+
+    The cutoff is midnight of (today - window), not "this time of day, N days
+    ago": these pages give a date with no clock time, so every item parses as
+    00:00. Comparing those against a mid-afternoon cutoff would quietly clip
+    the window short and always drop an item published exactly N days ago.
+    """
+    today = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
+    cutoff = today - timedelta(days=UNIVERSITY_WINDOW_DAYS)
+    collected = []
+    for src in UNIVERSITY_SOURCES:
+        try:
+            raw = fetch(src["url"])
+            parser = PARSERS[src["parser"]]
+            items = parser(raw.decode("utf-8", errors="replace"))
+        except Exception as exc:
+            print(f"[warn] {src['name']}: could not fetch/parse news page ({exc})", file=sys.stderr)
+            continue
+        if not items:
+            print(f"[warn] {src['name']}: parser found no items -- markup may have changed "
+                  f"({src['url']})", file=sys.stderr)
+            continue
+        fresh = [it for it in items if it["pub_dt"] and it["pub_dt"] >= cutoff]
+        fresh = fresh[:MAX_UNIVERSITY_ITEMS_PER_SOURCE]
+        for it in fresh:
+            collected.append({
+                "title": it["title"],
+                "link": it["link"],
+                "summary": truncate(it["summary"], SUMMARY_MAX_CHARS),
+                "source": src["name"],
+                "pub_dt": it["pub_dt"],
+            })
+        print(f"[info] {src['name']}: {len(items)} research item(s) on page, "
+              f"{len(fresh)} within {UNIVERSITY_WINDOW_DAYS} days")
+    return collected
+
+
 def collect():
     collected = []
     for src in SOURCES:
@@ -192,9 +338,7 @@ def collect():
     return collected
 
 
-def main():
-    collected = collect()
-
+def _dedupe_sort_trim(collected, cap):
     seen_links = set()
     deduped = []
     for it in collected:
@@ -202,23 +346,35 @@ def main():
             continue
         seen_links.add(it["link"])
         deduped.append(it)
-
     deduped.sort(key=lambda it: it["pub_dt"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
-    deduped = deduped[:MAX_ITEMS_TOTAL]
+    return deduped[:cap]
 
-    out_items = []
-    for it in deduped:
-        out_items.append({
-            "title": it["title"],
-            "link": it["link"],
-            "summary": it["summary"],
-            "source": it["source"],
-            "pub_date": it["pub_dt"].strftime("%Y-%m-%d") if it["pub_dt"] else None,
-        })
+
+def _serialize(items):
+    return [{
+        "title": it["title"],
+        "link": it["link"],
+        "summary": it["summary"],
+        "source": it["source"],
+        "pub_date": it["pub_dt"].strftime("%Y-%m-%d") if it["pub_dt"] else None,
+    } for it in items]
+
+
+def main():
+    university_items = _dedupe_sort_trim(collect_universities(), MAX_UNIVERSITY_ITEMS_TOTAL)
+    media_items = _dedupe_sort_trim(collect(), MAX_ITEMS_TOTAL)
+
+    # A story can legitimately appear in both groups (a university press
+    # release picked up by Arab News). The university copy wins, since it is
+    # the primary source; drop the duplicate from the media list.
+    university_links = {it["link"] for it in university_items}
+    media_items = [it for it in media_items if it["link"] not in university_links]
 
     out = {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "items": out_items,
+        "university_window_days": UNIVERSITY_WINDOW_DAYS,
+        "university_items": _serialize(university_items),
+        "items": _serialize(media_items),
     }
 
     out_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "_data", "science_news.json")
@@ -227,7 +383,8 @@ def main():
         json.dump(out, f, ensure_ascii=False, indent=2)
         f.write("\n")
 
-    print(f"[info] wrote {len(out_items)} item(s) to {out_path}")
+    print(f"[info] wrote {len(out['university_items'])} university item(s) and "
+          f"{len(out['items'])} media item(s) to {out_path}")
 
 
 if __name__ == "__main__":
