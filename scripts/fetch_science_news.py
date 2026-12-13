@@ -52,6 +52,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -152,12 +153,38 @@ def truncate(text, n):
     return cut.rstrip(",.;:- ") + "…"
 
 
-def fetch(url):
-    result = subprocess.run(
-        ["curl", "-sS", "-L", "--max-time", str(TIMEOUT), "-A", USER_AGENT, url],
-        capture_output=True, check=True,
-    )
-    return result.stdout
+def fetch(url, attempts=2):
+    """Fetch a URL with curl, retrying once on failure.
+
+    One retry because these are scheduled unattended runs and a single
+    blip shouldn't blank out a source until the next run hours later.
+    """
+    last_exc = None
+    for attempt in range(1, attempts + 1):
+        try:
+            result = subprocess.run(
+                ["curl", "-sS", "-L", "--max-time", str(TIMEOUT), "-A", USER_AGENT, url],
+                capture_output=True, check=True,
+            )
+            return result.stdout
+        except subprocess.CalledProcessError as exc:
+            last_exc = exc
+            if attempt < attempts:
+                time.sleep(3)
+    raise last_exc
+
+
+def looks_like_html_page(raw):
+    """True if a response is an HTML document rather than the XML feed we asked for.
+
+    Worth detecting separately: when a publisher blocks or rate-limits the
+    runner (these news sites do block datacenter IPs -- see Design notes),
+    the body comes back as an HTML error/challenge page, and feeding that to
+    the XML parser produces a baffling 'invalid token' error that looks like
+    a code bug rather than a blocked request.
+    """
+    head = raw[:600].lstrip().lower()
+    return head.startswith(b"<!doctype html") or head.startswith(b"<html")
 
 
 def repair_truncated_xml(xml_bytes):
@@ -319,6 +346,10 @@ def collect():
     for src in SOURCES:
         try:
             raw = fetch(src["feed_url"])
+            if looks_like_html_page(raw):
+                print(f"[warn] {src['name']}: got an HTML page instead of a feed -- "
+                      f"likely blocked or rate-limited this run ({src['feed_url']})", file=sys.stderr)
+                continue
             items = parse_feed(raw)
         except Exception as exc:
             print(f"[warn] {src['name']}: could not fetch/parse feed ({exc})", file=sys.stderr)
