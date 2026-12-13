@@ -1,5 +1,36 @@
 {
-  "generated_at": "2026-12-12T22:15:55Z",
+  "generated_at": "2026-12-13T00:44:22Z",
+  "university_window_days": 7,
+  "university_items": [
+    {
+      "title": "Molecular ‘glue’ brings perovskite solar panels closer to commercial reality",
+      "link": "https://www.kaust.edu.sa/news/molecular--glue--brings-perovskite-solar-panels-closer-to-commercial-reality",
+      "summary": "An international research team involving KAUST scientists has developed a molecular adhesive that improves the performance and durability of perovskite solar panels, bringing them closer to widespread commercial use.",
+      "source": "KAUST",
+      "pub_date": "2026-12-10"
+    },
+    {
+      "title": "Engineered fabric cools skin by up to 12 degrees Celsius in extreme heat",
+      "link": "https://www.kaust.edu.sa/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "summary": "Researchers at King Abdullah University of Science and Technology (KAUST) have developed a textile that keeps skin cooler than cotton in extreme heat while suppressing bacteria associated with sweat-soaked clothing.",
+      "source": "KAUST",
+      "pub_date": "2026-12-09"
+    },
+    {
+      "title": "Computers team up to analyze spatial data without a central server",
+      "link": "https://www.kaust.edu.sa/news/computers-team-up-to-analyze-spatial-data-without-a-central-server",
+      "summary": "A new method allows computers to work together to analyze measurements taken across many locations, such as temperature or pollution, without gathering all the data in one place.",
+      "source": "KAUST",
+      "pub_date": "2026-12-08"
+    },
+    {
+      "title": "Turning Digital Business Research into Real Tools",
+      "link": "https://news.kfupm.edu.sa/news/turning-digital-business-research-into-real-tools/381/",
+      "summary": "Dr. Yogesh Dwivedi, a globally cited researcher at KFUPM Business School, leads projects advancing Saudi Arabia’s digital fin ...",
+      "source": "KFUPM",
+      "pub_date": "2026-12-06"
+    }
+  ],
   "items": [
     {
       "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
