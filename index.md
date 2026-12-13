@@ -31,6 +31,7 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 .hero h2{font:700 clamp(32px,4.5vw,56px)/1.06 Georgia,serif;margin:14px 0}
 .section-title{font:700 32px/1.2 Georgia,serif;border-top:2px solid var(--ink);padding-top:16px;margin:42px 0 20px}
 .section-sub{color:var(--muted);margin:-10px 0 24px;max-width:70ch}
+.group-title{font:700 21px/1.25 Georgia,serif;margin:34px 0 14px;color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .story{border-top:1px solid var(--line);padding:18px 0}
 .story h3{font:700 25px/1.22 Georgia,serif;margin:12px 0}
@@ -138,20 +139,40 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 
 <section id="news">
 <h2 class="section-title">Newsroom</h2>
-<p class="section-sub">Auto-refreshed every few hours by a script that scans public feeds from outlets like the ones above and keeps science- and technology-relevant stories. Picks are by keyword match, not yet by a human editor or an AI judging relevance — so expect the occasional miss. Every item links back to the original source.</p>
+<p class="section-sub">Refreshed automatically several times a day. Every item links back to the original source.</p>
+
+{% assign unis = site.data.science_news.university_items %}
+{% assign window = site.data.science_news.university_window_days | default: 7 %}
+<h3 class="group-title">Research from Saudi universities</h3>
+<p class="section-sub">Pulled directly from each university's own research news page, from the last {{ window }} days. These are categorised as research by the universities themselves, so nothing here is guesswork on our part.</p>
+{% if unis and unis.size > 0 %}
+<div class="grid">
+{% for n in unis %}
+<article class="story"><span class="eyebrow">{{ n.source }}{% if n.pub_date %} · {{ n.pub_date }}{% endif %}</span><h3><a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.title }}</a></h3><p>{{ n.summary }}</p></article>
+{% endfor %}
+</div>
+{% else %}
+<div class="note">
+<p>No new research announcements from the universities we track in the last {{ window }} days. This section fills itself as they publish.</p>
+</div>
+{% endif %}
+
 {% assign news = site.data.science_news.items %}
+<h3 class="group-title">From regional media</h3>
+<p class="section-sub">Science and technology stories from general news feeds, selected by keyword match rather than by an editor — so expect the occasional miss.</p>
 {% if news and news.size > 0 %}
 <div class="grid">
 {% for n in news %}
 <article class="story"><span class="eyebrow">{{ n.source }}{% if n.pub_date %} · {{ n.pub_date }}{% endif %}</span><h3><a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.title }}</a></h3><p>{{ n.summary }}</p></article>
 {% endfor %}
 </div>
-<p class="section-sub" style="margin-top:28px;font-size:13px">Last refreshed {{ site.data.science_news.generated_at }} (UTC).</p>
 {% else %}
 <div class="note">
 <p>The automated feed hasn't run yet, or didn't find anything on its last pass — check back soon, or see the Resources directory above for Arab science news being published right now.</p>
 </div>
 {% endif %}
+
+<p class="section-sub" style="margin-top:28px;font-size:13px">Last refreshed {{ site.data.science_news.generated_at }} (UTC).</p>
 <div class="note">
 <p><strong>Planned next — research digest:</strong> Summary of notable papers recently published by researchers at leading Saudi universities, in plain language for a general audience, always linking back to the original paper.</p>
 </div>
