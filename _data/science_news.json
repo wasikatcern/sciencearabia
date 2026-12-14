@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:30:53Z",
+  "generated_at": "2026-12-14T07:59:03Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -22,22 +22,36 @@
       "summary": "A new method allows computers to work together to analyze measurements taken across many locations, such as temperature or pollution, without gathering all the data in one place.",
       "source": "KAUST",
       "pub_date": "2026-12-08"
-    },
-    {
-      "title": "Turning Digital Business Research into Real Tools",
-      "link": "https://news.kfupm.edu.sa/news/turning-digital-business-research-into-real-tools/381/",
-      "summary": "Dr. Yogesh Dwivedi, a globally cited researcher at KFUPM Business School, leads projects advancing Saudi Arabia’s digital fin ...",
-      "source": "KFUPM",
-      "pub_date": "2026-12-06"
     }
   ],
   "items": [
     {
-      "title": "How AI deepfakes are being used against Arab women",
-      "link": "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss",
-      "summary": "Arab women say they have few legal protections when deepfakes are used against them.",
+      "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+      "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+      "summary": "Opposition says Australia is 'under cyber siege' as data of millions exposed in tsunami of hacks.",
       "source": "Al Jazeera",
-      "pub_date": "2026-12-13"
+      "pub_date": "2026-12-14"
+    },
+    {
+      "title": "Le Pen’s curious far-right campaign in France’s far-flung Mayotte",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte?traffic_source=rss",
+      "summary": "France’s far-right leader Marine Le Pen lashed out at undocumented migrants during a visit to the island of Mayotte.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-14"
+    },
+    {
+      "title": "Satellite images show devastation of Serbia blast",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss",
+      "summary": "Satellite images show the devastation around a Serbian explosives factory before and after deadly blasts rocked Baric.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-14"
+    },
+    {
+      "title": "As 2027 nears, fears of an AI bubble burst have waned but not gone",
+      "link": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
+      "summary": "US stocks are substantially less expensive than at the start of 2026, but still pricey by historical standards.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-14"
     }
   ]
 }
