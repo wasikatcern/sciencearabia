@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:06:42Z",
+  "generated_at": "2026-12-16T05:58:13Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -15,20 +15,34 @@
       "summary": "Researchers at King Abdullah University of Science and Technology (KAUST) have developed a textile that keeps skin cooler than cotton in extreme heat while suppressing bacteria associated with sweat-soaked clothing.",
       "source": "KAUST",
       "pub_date": "2026-12-09"
-    },
-    {
-      "title": "Computers team up to analyze spatial data without a central server",
-      "link": "https://www.kaust.edu.sa/news/computers-team-up-to-analyze-spatial-data-without-a-central-server",
-      "summary": "A new method allows computers to work together to analyze measurements taken across many locations, such as temperature or pollution, without gathering all the data in one place.",
-      "source": "KAUST",
-      "pub_date": "2026-12-08"
     }
   ],
   "items": [
     {
-      "title": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
-      "link": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
-      "summary": "Artificial intelligence, energy production to dominate discussions as Trump and Xi set to meet for a private dinner.",
+      "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
+      "summary": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-16"
+    },
+    {
+      "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+      "summary": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-16"
+    },
+    {
+      "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+      "link": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
+      "summary": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-16"
+    },
+    {
+      "title": "EU seeks ban on AI use to discipline, fire employees",
+      "link": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+      "summary": "Bloc is also proposing workers' right to 'disconnect' from jobs across the EU.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-15"
     }
