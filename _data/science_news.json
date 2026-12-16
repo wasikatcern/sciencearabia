@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-16T05:58:13Z",
+  "generated_at": "2026-12-16T17:17:32Z",
   "university_window_days": 7,
   "university_items": [
+    {
+      "title": "Shining a light on cleaner fuels",
+      "link": "https://www.kaust.edu.sa/news/shining-a-light-on-cleaner-fuels",
+      "summary": "KAUST researchers are using light for speedier analysis of new jet fuels and to watch fuels break apart as they heat up.",
+      "source": "KAUST",
+      "pub_date": "2026-12-16"
+    },
     {
       "title": "Molecular ‘glue’ brings perovskite solar panels closer to commercial reality",
       "link": "https://www.kaust.edu.sa/news/molecular--glue--brings-perovskite-solar-panels-closer-to-commercial-reality",
@@ -19,32 +26,25 @@
   ],
   "items": [
     {
-      "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
-      "summary": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
+      "title": "US states seek moratorium on AI development without safeguards",
+      "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+      "summary": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-16"
     },
     {
-      "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-      "summary": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
+      "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+      "link": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+      "summary": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-16"
     },
     {
-      "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
-      "link": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
-      "summary": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
+      "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+      "link": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+      "summary": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-16"
-    },
-    {
-      "title": "EU seeks ban on AI use to discipline, fire employees",
-      "link": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
-      "summary": "Bloc is also proposing workers' right to 'disconnect' from jobs across the EU.",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-15"
     }
   ]
 }
