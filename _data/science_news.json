@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:17:32Z",
+  "generated_at": "2026-12-17T00:08:18Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -15,34 +15,41 @@
       "summary": "An international research team involving KAUST scientists has developed a molecular adhesive that improves the performance and durability of perovskite solar panels, bringing them closer to widespread commercial use.",
       "source": "KAUST",
       "pub_date": "2026-12-10"
-    },
-    {
-      "title": "Engineered fabric cools skin by up to 12 degrees Celsius in extreme heat",
-      "link": "https://www.kaust.edu.sa/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "summary": "Researchers at King Abdullah University of Science and Technology (KAUST) have developed a textile that keeps skin cooler than cotton in extreme heat while suppressing bacteria associated with sweat-soaked clothing.",
-      "source": "KAUST",
-      "pub_date": "2026-12-09"
     }
   ],
   "items": [
     {
+      "title": "Google agrees to $1bn settlement over AI use in schools",
+      "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+      "summary": "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-16"
+    },
+    {
+      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+      "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+      "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-16"
+    },
+    {
+      "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+      "link": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+      "summary": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-16"
+    },
+    {
+      "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+      "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+      "summary": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-16"
+    },
+    {
       "title": "US states seek moratorium on AI development without safeguards",
       "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
       "summary": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-16"
-    },
-    {
-      "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
-      "link": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
-      "summary": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-16"
-    },
-    {
-      "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
-      "link": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
-      "summary": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-16"
     }
