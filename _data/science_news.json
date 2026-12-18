@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:08:44Z",
+  "generated_at": "2026-12-18T05:28:20Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -8,20 +8,27 @@
       "summary": "KAUST researchers are using light for speedier analysis of new jet fuels and to watch fuels break apart as they heat up.",
       "source": "KAUST",
       "pub_date": "2026-12-16"
-    },
-    {
-      "title": "Molecular ‘glue’ brings perovskite solar panels closer to commercial reality",
-      "link": "https://www.kaust.edu.sa/news/molecular--glue--brings-perovskite-solar-panels-closer-to-commercial-reality",
-      "summary": "An international research team involving KAUST scientists has developed a molecular adhesive that improves the performance and durability of perovskite solar panels, bringing them closer to widespread commercial use.",
-      "source": "KAUST",
-      "pub_date": "2026-12-10"
     }
   ],
   "items": [
     {
-      "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-      "link": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-      "summary": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
+      "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+      "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+      "summary": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-18"
+    },
+    {
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+      "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-17"
+    },
+    {
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+      "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-17"
     }
