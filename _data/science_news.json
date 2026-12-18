@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:51:38Z",
+  "generated_at": "2026-12-18T22:01:52Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -12,9 +12,23 @@
   ],
   "items": [
     {
-      "title": "Japan hikes interest rates to highest level since 1995",
-      "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-      "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
+      "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+      "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+      "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-18"
+    },
+    {
+      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+      "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+      "summary": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-18"
+    },
+    {
+      "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+      "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+      "summary": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-18"
     }
