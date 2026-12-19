@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:01:52Z",
+  "generated_at": "2026-12-19T05:16:34Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -12,7 +12,21 @@
   ],
   "items": [
     {
-      "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+      "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-19"
+    },
+    {
+      "title": "China launches new remote sensing satellite",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+      "summary": "China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-18"
+    },
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
       "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
       "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
       "source": "Al Jazeera",
@@ -22,13 +36,6 @@
       "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
       "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
       "summary": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-18"
-    },
-    {
-      "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-      "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-      "summary": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-18"
     }
