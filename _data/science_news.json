@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:16:34Z",
+  "generated_at": "2026-12-19T12:15:26Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -12,32 +12,25 @@
   ],
   "items": [
     {
-      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-      "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
+      "title": "Why is the world fighting over AI chips?",
+      "link": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
+      "summary": "Governments are stopping shipments of advanced computer chips at borders.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-19"
     },
     {
-      "title": "China launches new remote sensing satellite",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-      "summary": "China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.",
+      "title": "India’s food safety crisis: A growing threat to public health",
+      "link": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss",
+      "summary": "From toxic chemicals to unhygienic kitchens, 101 East investigates India's food safety crisis.",
       "source": "Al Jazeera",
-      "pub_date": "2026-12-18"
+      "pub_date": "2026-12-19"
     },
     {
-      "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-      "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-      "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+      "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
+      "link": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
+      "summary": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
       "source": "Al Jazeera",
-      "pub_date": "2026-12-18"
-    },
-    {
-      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-      "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-      "summary": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-18"
+      "pub_date": "2026-12-19"
     }
   ]
 }
