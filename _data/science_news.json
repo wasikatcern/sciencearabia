@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:06:19Z",
+  "generated_at": "2026-12-20T12:23:33Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -12,11 +12,18 @@
   ],
   "items": [
     {
-      "title": "Iran claims the US is arming dissidents. Is it true?",
-      "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-      "summary": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+      "link": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+      "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
       "source": "Al Jazeera",
-      "pub_date": "2026-12-19"
+      "pub_date": "2026-12-20"
+    },
+    {
+      "title": "British universities can no longer take international students for granted",
+      "link": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
+      "summary": "The United Kingdom can no longer rely solely on its historical reputation to attract international students.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-20"
     }
   ]
 }
