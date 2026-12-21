@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:39:23Z",
+  "generated_at": "2026-12-21T05:44:38Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -12,10 +12,73 @@
   ],
   "items": [
     {
-      "title": "Hidden In Plain Sight | True Crime Reports",
-      "link": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-      "summary": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
+      "title": "Israel suspected in Iranian scientist assassination",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+      "summary": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
       "source": "Al Jazeera",
+      "pub_date": "2026-12-21"
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
+      "link": "https://www.arabnews.com/world/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-3017222",
+      "summary": "Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft CEO Satya Nadella questioning the cybersecurity research priorities of leading…",
+      "source": "Arab News",
+      "pub_date": "2026-12-21"
+    },
+    {
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "link": "https://www.arabnews.com/world/us-senate-passes-export-control-legislation-amid-nvidia-concerns-3017219",
+      "summary": "WASHINGTON: The US Senate passed export-control legislation early on Sunday after pressure mounted on lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and…",
+      "source": "Arab News",
+      "pub_date": "2026-12-20"
+    },
+    {
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-20"
+    },
+    {
+      "title": "Libya teachers’ strike over after more than three months",
+      "link": "https://www.arabnews.com/middle-east/libya-teachers-strike-over-after-more-than-three-months-3017208",
+      "summary": "TRIPOLI: Libyan students returned to classrooms on Sunday as a teachers’ strike that lasted more than three months came to an end after the government caved to their demands. “On Sunday, classes resumed across the…",
+      "source": "Arab News",
+      "pub_date": "2026-12-20"
+    },
+    {
+      "title": "How Beirut’s uncollected trash became a political weapon in Lebanon",
+      "link": "https://www.arabnews.com/middle-east/how-beiruts-uncollected-trash-became-a-political-weapon-in-lebanon-3017134",
+      "summary": "Twenty meters. Thirty. Even 40. Charbel Khoury can tell you how far the smell of garbage travels. He learned it in 2015, when Beirut’s waste crisis dragged on for months. Last week, as the 37-year-old walked through…",
+      "source": "Arab News",
+      "pub_date": "2026-12-20"
+    },
+    {
+      "title": "WHO chief visits town stricken by Ebola and attacks",
+      "link": "https://www.arabnews.com/world/who-chief-visits-town-stricken-by-ebola-and-attacks-3017203",
+      "summary": "MABALAKO: The head of the World Health Organization on Sunday toured a Democratic Republic of Congo district stricken by the Ebola virus but also hit by attacks by armed groups. Tedros Adhanom Ghebreyesus went to…",
+      "source": "Arab News",
+      "pub_date": "2026-12-20"
+    },
+    {
+      "title": "AlUla Arts Festival returns with ‘Rhythms of the Earth’",
+      "link": "https://www.arabnews.com/saudi-arabia/alula-arts-festival-returns-with-rhythms-of-the-earth-3017154",
+      "summary": "ALULA: The AlUla Arts Festival will return for its sixth edition from Jan. 15 to Feb. 6, 2027, bringing together Saudi and international artists for a program of exhibitions, performances and cultural experiences. Under…",
+      "source": "Arab News",
+      "pub_date": "2026-12-20"
+    },
+    {
+      "title": "Al-Baha reserve becomes eighth Saudi site on IUCN Green List",
+      "link": "https://www.arabnews.com/green-blue/al-baha-reserve-becomes-eighth-saudi-site-on-iucn-green-list-3017163",
+      "summary": "JEDDAH: The International Union for Conservation of Nature has added Jabal Shada Al-A’la Reserve in Al-Baha region to its Green List of effectively and equitably managed protected areas, raising the number of Saudi…",
+      "source": "Arab News",
+      "pub_date": "2026-12-20"
+    },
+    {
+      "title": "Riyadh book fair organizers hail event as platform for cultural, intellectual experiences",
+      "link": "https://www.arabnews.com/saudi-arabia/riyadh-book-fair-organizers-hail-event-as-platform-for-cultural-intellectual-experiences-3017168",
+      "summary": "RIYADH: Organizers of the Riyadh International Book Fair 2026 have hailed the recently concluded event as a platform for intellectual and cultural experiences. The 10-day fair at King Saud University, which was…",
+      "source": "Arab News",
       "pub_date": "2026-12-20"
     }
   ]
