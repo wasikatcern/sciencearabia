@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:53:26Z",
+  "generated_at": "2026-12-23T23:00:03Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -26,9 +26,23 @@
   ],
   "items": [
     {
-      "title": "Mexican fisherman says SpaceX is hurting his catch",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
-      "summary": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
+      "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+      "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+      "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-23"
+    },
+    {
+      "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
+      "link": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
+      "summary": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-23"
+    },
+    {
+      "title": "Argentina approves tax breaks to attract AI data centre investment",
+      "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+      "summary": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-23"
     }
