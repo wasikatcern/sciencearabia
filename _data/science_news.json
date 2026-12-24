@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:00:03Z",
+  "generated_at": "2026-12-24T06:10:26Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -15,34 +15,27 @@
       "summary": "Rays closest to extinction receive less research attention than less threatened species, leaving gaps in the knowledge needed to protect them.",
       "source": "KAUST",
       "pub_date": "2026-12-22"
-    },
-    {
-      "title": "Shining a light on cleaner fuels",
-      "link": "https://www.kaust.edu.sa/news/shining-a-light-on-cleaner-fuels",
-      "summary": "KAUST researchers are using light for speedier analysis of new jet fuels and to watch fuels break apart as they heat up.",
-      "source": "KAUST",
-      "pub_date": "2026-12-16"
     }
   ],
   "items": [
     {
+      "title": "Finland shoots down flying object, probes suspected airspace violation",
+      "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+      "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-24"
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "summary": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-24"
+    },
+    {
       "title": "Chile shuts down major copper mine amid environmental contamination crisis",
       "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
       "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-23"
-    },
-    {
-      "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
-      "link": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
-      "summary": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-23"
-    },
-    {
-      "title": "Argentina approves tax breaks to attract AI data centre investment",
-      "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-      "summary": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-23"
     }
