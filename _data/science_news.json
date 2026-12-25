@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:52:38Z",
+  "generated_at": "2026-12-25T22:58:41Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -19,9 +19,30 @@
   ],
   "items": [
     {
-      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-      "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-25"
+    },
+    {
+      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+      "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+      "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-25"
+    },
+    {
+      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+      "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+      "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-25"
+    },
+    {
+      "title": "China launches remote-sensing satellites",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+      "summary": "China launches remote-sensing satellites",
       "source": "Al Jazeera",
       "pub_date": "2026-12-25"
     }
