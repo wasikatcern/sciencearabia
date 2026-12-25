@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:58:29Z",
+  "generated_at": "2026-12-25T06:06:29Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -19,18 +19,25 @@
   ],
   "items": [
     {
-      "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
-      "link": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-      "summary": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "link": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+      "summary": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
       "source": "Al Jazeera",
-      "pub_date": "2026-12-24"
+      "pub_date": "2026-12-25"
     },
     {
-      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-      "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-      "summary": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
+      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
       "source": "Al Jazeera",
-      "pub_date": "2026-12-24"
+      "pub_date": "2026-12-25"
+    },
+    {
+      "title": "A Christmas message from the International Space Station",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+      "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-25"
     }
   ]
 }
