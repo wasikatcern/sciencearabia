@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:10:25Z",
+  "generated_at": "2026-12-26T21:53:04Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -17,5 +17,20 @@
       "pub_date": "2026-12-22"
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-26"
+    },
+    {
+      "title": "Can the US block China’s access to AI chips?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "summary": "Trump says he will sign a bill tightening export controls.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-26"
+    }
+  ]
 }
