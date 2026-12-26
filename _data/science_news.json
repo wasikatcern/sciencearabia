@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:57:16Z",
+  "generated_at": "2026-12-26T13:10:25Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -17,34 +17,5 @@
       "pub_date": "2026-12-22"
     }
   ],
-  "items": [
-    {
-      "title": "MahamaCares: After US aid cuts, Ghana looks within",
-      "link": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
-      "summary": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-26"
-    },
-    {
-      "title": "King Charles warns of technology’s potential for harm in Christmas message",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-      "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-26"
-    },
-    {
-      "title": "AI Disaster Deadlines",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-      "summary": "Four powerful people put a date on an AI disaster, all within two weeks.",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-25"
-    },
-    {
-      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-      "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-      "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-25"
-    }
-  ]
+  "items": []
 }
