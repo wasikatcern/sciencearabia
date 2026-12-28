@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:19:50Z",
+  "generated_at": "2026-12-28T06:42:23Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -19,11 +19,18 @@
   ],
   "items": [
     {
-      "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-      "summary": "A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.",
+      "title": "Serbia’s Saicic set to win presidential vote",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+      "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
       "source": "Al Jazeera",
-      "pub_date": "2026-12-27"
+      "pub_date": "2026-12-28"
+    },
+    {
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-28"
     }
   ]
 }
