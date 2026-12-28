@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-28T06:42:23Z",
+  "generated_at": "2026-12-28T22:31:28Z",
   "university_window_days": 7,
   "university_items": [
+    {
+      "title": "KFUPM: 2026 Research Highlights",
+      "link": "https://news.kfupm.edu.sa/news/kfupm-2026-research-highlights/391/",
+      "summary": "In 2026, KFUPM boosted its research impact by funding 658 projects (517 researchers) in areas like hydrogen and AI, hosting 1 ...",
+      "source": "KFUPM",
+      "pub_date": "2026-12-28"
+    },
     {
       "title": "Building a Greener Future Beyond Conventional Cement",
       "link": "https://news.kfupm.edu.sa/news/building-a-greener-future-beyond-conventional-cement/388/",
@@ -19,16 +26,9 @@
   ],
   "items": [
     {
-      "title": "Serbia’s Saicic set to win presidential vote",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-      "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-28"
-    },
-    {
-      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "title": "Major airlines halt flights to Cuba after US air strikes",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+      "summary": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-28"
     }
