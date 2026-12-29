@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:31:28Z",
+  "generated_at": "2026-12-29T07:12:43Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -26,11 +26,18 @@
   ],
   "items": [
     {
-      "title": "Major airlines halt flights to Cuba after US air strikes",
-      "link": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
-      "summary": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
+      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+      "link": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+      "summary": "Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report.",
       "source": "Al Jazeera",
-      "pub_date": "2026-12-28"
+      "pub_date": "2026-12-29"
+    },
+    {
+      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+      "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+      "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-29"
     }
   ]
 }
