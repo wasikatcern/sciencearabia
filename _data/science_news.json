@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:00:02Z",
+  "generated_at": "2026-12-30T06:34:37Z",
   "university_window_days": 7,
   "university_items": [
     {
@@ -15,27 +15,34 @@
       "summary": "KFUPM researchers developed cement-free geopolymer blocks from local industrial waste that cut labor by 60%, waste by 50%, an ...",
       "source": "KFUPM",
       "pub_date": "2026-12-23"
-    },
-    {
-      "title": "The endangered rays science is overlooking",
-      "link": "https://www.kaust.edu.sa/news/the-endangered-rays-science-is-overlooking",
-      "summary": "Rays closest to extinction receive less research attention than less threatened species, leaving gaps in the knowledge needed to protect them.",
-      "source": "KAUST",
-      "pub_date": "2026-12-22"
     }
   ],
   "items": [
     {
-      "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-      "link": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-      "summary": "Chile's environment regulator has also reaffirmed a work stoppage of operations at the site until January 15.",
+      "title": "Google says hackers stole code from Gemini AI models",
+      "link": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+      "summary": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
       "source": "Al Jazeera",
-      "pub_date": "2026-12-29"
+      "pub_date": "2026-12-30"
     },
     {
-      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-      "link": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-      "summary": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-30"
+    },
+    {
+      "title": "Muslims in German town to lose prayer space after AfD resolution",
+      "link": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+      "summary": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-30"
+    },
+    {
+      "title": "Astronauts complete spacewalk to repair ISS cooling system",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+      "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-29"
     }
