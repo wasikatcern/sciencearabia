@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-31T06:27:55Z",
+  "generated_at": "2026-12-31T19:53:11Z",
   "university_window_days": 7,
   "university_items": [
+    {
+      "title": "Unlocking Oil Reserves Through Innovative Technologies",
+      "link": "https://news.kfupm.edu.sa/news/unlocking-oil-reserves-through-innovative-technologies/393/",
+      "summary": "A 10-year KFUPM and Saudi Aramco project produced three commercial thermochemical products (EXO-STIM, EXO-STORM, and EXO-CLEA ...",
+      "source": "KFUPM",
+      "pub_date": "2026-12-31"
+    },
     {
       "title": "KFUPM: 2026 Research Highlights",
       "link": "https://news.kfupm.edu.sa/news/kfupm-2026-research-highlights/391/",
@@ -12,9 +19,23 @@
   ],
   "items": [
     {
-      "title": "AI in 2027: What experts and investment banks predict",
-      "link": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
-      "summary": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
+      "title": "FCC approves second US data centre project in space",
+      "link": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+      "summary": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-31"
+    },
+    {
+      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+      "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+      "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+      "source": "Al Jazeera",
+      "pub_date": "2026-12-31"
+    },
+    {
+      "title": "What’s next for the global economy in 2027?",
+      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
       "source": "Al Jazeera",
       "pub_date": "2026-12-31"
     }
